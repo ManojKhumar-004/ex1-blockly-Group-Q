@@ -5,14 +5,14 @@
       {
         "type": "rbac_policy",
         "fields": {
-          "NAME": "{{policy_name}}"
+          "NAME": "AutomotiveDealership"
         },
         "inputs": {
           "ROLES": {
             "block": {
               "type": "rbac_role",
               "fields": {
-                "ROLE": "{{ROLE1}}"
+                "ROLE": "GENERALMANAGER"
               }
             }
           },
@@ -21,14 +21,14 @@
               "type": "rbac_rule",
               "fields": {
                 "EFFECT": "ALLOW",
-                "ACTION": "{{ACTION1}}"
+                "ACTION": "DISCOUNT"
               },
               "inputs": {
                 "RESOURCES": {
                   "block": {
                     "type": "rbac_resource",
                     "fields": {
-                      "RES": "{{RESOURCE1}}"
+                      "RES": "VEHICLETITLES"
                     }
                   }
                 }
